@@ -1,0 +1,71 @@
+nav{
+    display: block;
+    padding: 20px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    
+  }
+  .elements-header,.Header-elements,h1{
+    display: inline;
+    font-weight: 600;
+  }
+  
+  .elements-header,.Header-elements{
+    font-size: 16px;
+  }
+  .elements-header{
+   padding-left: 60%;
+   font-size: 10px;
+  }
+  .Header-elements:hover{
+    color: blueviolet;
+    cursor: pointer;
+  }
+
+.js-login-button{
+    margin-left: 150px;
+    border: 2px black solid;
+    padding: 3px 5px 3px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.js-login-button:hover{
+    background: transparent;
+    color: blueviolet;
+    border-color: blueviolet;
+}
+.touggle-link{
+    color: black;
+    text-decoration: none;
+}
+.touggle-link:hover{
+    color: blueviolet;
+}
+.js-login-link{
+    color: black;
+    text-decoration: none;
+}
+.js-login-link:hover{
+  color: blueviolet;
+}
+.my-profile{
+  border-radius: 50px;
+  border-left: 100px;
+}
+.js-cato-link{
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+.js-link-button-container{
+  display: flex;
+  justify-content: center;
+}
+.js-link-button{
+  text-align: center;
+  border: none;
+  background-color: rgb(190, 43, 68);
+  padding: 6px;
+  margin: 50px;
+  
+}

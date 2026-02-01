@@ -1,0 +1,86 @@
+*{
+    font-family: Roboto,arial;
+}
+.js-login-container{
+    box-shadow: #1f252c 0px 20px 30px -10px;
+    border-radius: 5px;
+    background-color: rgb(245, 235, 235);
+    padding: 20px;
+    width: 300px;
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    margin-left: 40%;
+}
+.login-title{
+   text-align: center;
+}
+.js-login-container h1{
+    text-align: center;
+}
+.js-email-label{
+    font-weight: 600;
+    font-size: 20px;
+}
+.js-email-box,.js-password-box{
+    padding: 7px;
+    width: 200px;
+    border: 1px black solid;
+    border-radius: 6px;
+}
+.js-password-label{
+    font-weight: 600;
+    font-size: 20px;
+}
+.login-container{
+    text-align: center;
+}
+.login-button{
+    width: 130px;
+    padding: 8px;
+    margin-right: 20px;
+    background-color: black;
+    color: white;
+    border: 1px black solid;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+.js-or{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+.js-continue{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 17px;
+    color: rgb(5, 5, 5);
+}
+.images-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 5px;
+}
+.image-element{
+    box-shadow: #3c4650 0px 20px 30px -10px;
+    border-radius: 50%;
+    padding: 3px;
+    cursor: pointer;
+}
+.forget-password{
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.forget-password:hover{
+    cursor: pointer;
+    opacity: 0.7;
+}
+.signup-link{
+    color: white;
+    text-decoration: none;
+}

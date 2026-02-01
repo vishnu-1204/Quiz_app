@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+<body>
+   <div class="js-login-container">
+       
+        <form>
+            <h1 class="login-title">Login</h1>
+            <hr>
+            <p class="js-username-label">Username</p>
+            <input type="text" class="js-username-box" name="text">
+
+            <p class="js-password-label">Password</p>
+            <input type="password" class="js-password-box"> <br><br>
+            <div class="login-container">
+                <button class="login-button" onclick="logIn()">
+                <a href="Homepage.html" class="button-link">
+                    Login
+                </a>
+                </button>
+            </div>
+            <p>I did't have an account <span class="sign-up">
+            <a href="signup.html" class="js-signup-link">Sign up</a>
+            </span></p>
+        </form>
+   </div>
+   <script>
+    function logIn(){
+        alert('Loggedin succesfully');
+        window.location.href = "Homepage.html";
+    }
+</script>
+</body>
+</html>

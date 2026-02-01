@@ -1,0 +1,63 @@
+*{
+    font-family: Roboto,arial;
+}
+.js-login-container{
+    box-shadow: #1f252c 0px 20px 30px -10px;
+    border-radius: 5px;
+    background-color: rgb(58, 68, 54);
+    padding: 20px;
+    width: 300px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    margin-left: 40%;
+}
+.login-title{
+   text-align: center;
+}
+.js-login-container h1{
+    text-align: center;
+}
+.js-username-label{
+    font-weight: 600;
+    font-size: 20px;
+}
+.js-username-box,.js-password-box{
+    padding: 7px;
+    width: 200px;
+    border: 1px black solid;
+    border-radius: 6px;
+}
+.js-password-label{
+    font-weight: 600;
+    font-size: 20px;
+}
+.login-container{
+    text-align: center;
+}
+.login-button{
+    width: 130px;
+    padding: 8px;
+    margin-right: 20px;
+    background-color: black;
+    color: white;
+    border: 1px black solid;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+.sign-up{
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 15px;
+}
+.js-signup-link{
+    color: black;
+    text-decoration: none;
+}
+.button-link{
+    text-decoration: none;
+    color: white;
+}

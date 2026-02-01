@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+    <div class="bg-white p-6 rounded-lg shadow-md w-96">
+        <h1 class="text-xl font-bold mb-4">Quiz Master</h1>
+        <div id="quiz-container">
+            <p id="question" class="text-lg font-medium"></p>
+            <div id="answers" class="mt-4 space-y-2"></div>
+            <button id="next-btn" class="hidden mt-4 bg-blue-500 text-white py-2 px-4 rounded">Next</button>
+        </div>
+        <div id="result-container" class="hidden text-center">
+            <p id="result-text" class="text-lg font-bold"></p>
+            <button id="restart-btn" class="mt-4 bg-green-500 text-white py-2 px-4 rounded">Restart</button>
+            <button id="restart-btn" class="mt-4 bg-green-500 text-white py-2 px-4 rounded">
+                <a href="catagories.html" class="js-quiz">Back to Dashboard</a>
+            </button>
+        </div>
+    </div>
+    <script src="scripts/c++quiz.js"></script>
+</body>
+</html>
